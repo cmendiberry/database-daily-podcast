@@ -1,0 +1,9 @@
+Good morning. Here's this week's Database Daily, Monday, November 30, 2026.
+
+This week's news is light on Aurora-specific announcements but carries meaningful signal for SQL Server shops and RDS PostgreSQL teams.
+
+The biggest operational item is a fresh wave of RDS PostgreSQL minor versions — covering major versions 14 through 18. These releases typically bundle bug fixes and security patches, so now is the time to review what changed and line up your maintenance window upgrades. Aurora PostgreSQL teams: the source covers RDS specifically, so keep an eye out for a separate Aurora announcement.
+
+For SQL Server DBAs, two stories stand out. First, RDS for SQL Server has raised its per-instance database limit to 500 — a practical win for anyone running consolidated or multi-tenant environments who has been bumping against the old ceiling. Second, Microsoft has announced preview support for SQL Server 2025 on Ubuntu 26.04 LTS, starting with CU11. This is strictly evaluation and testing territory for now — not production — but if your organization is planning to standardize on Ubuntu 26.04 as its next LTS baseline, this is your opportunity to get ahead of compatibility validation.
+
+That's this week's Database Daily digest. Stay reliable out there.

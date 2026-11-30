@@ -1,0 +1,60 @@
+{
+  "episode_date": "2026-11-30",
+  "generated_at": "2026-11-30T23:52:29.331955+00:00",
+  "mode": "automated_research",
+  "sources_consulted": [
+    {
+      "source": "AWS What's New",
+      "feed_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "items_fetched": 100,
+      "items_relevant": 23,
+      "error": null
+    },
+    {
+      "source": "AWS Database Blog",
+      "feed_url": "https://aws.amazon.com/blogs/database/feed/",
+      "items_fetched": 20,
+      "items_relevant": 0,
+      "error": null
+    },
+    {
+      "source": "Microsoft SQL Server Blog",
+      "feed_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SQLServer",
+      "items_fetched": 20,
+      "items_relevant": 1,
+      "error": null
+    }
+  ],
+  "stories_selected": [
+    {
+      "title": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/",
+      "source": "AWS What's New",
+      "published": "2026-11-26",
+      "category": "General DBA",
+      "dba_relevance": "New minor versions are now available across all actively supported RDS PostgreSQL major versions (14 through 18); DBAs should review the release notes for bug and security fixes and schedule maintenance window upgrades accordingly. Note: the source confirms RDS, not Aurora PostgreSQL — Aurora teams should watch for a separate Aurora-specific announcement."
+    },
+    {
+      "title": "Amazon RDS for SQL Server now supports up to 500 databases per instance",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-500-databases-per-instance",
+      "source": "AWS What's New",
+      "published": "2026-11-24",
+      "category": "SQL Server",
+      "dba_relevance": "RDS for SQL Server now allows up to 500 databases per instance, up from the previous limit — a meaningful capacity change for teams running dense multi-tenant or consolidated workloads who have been constrained by that ceiling."
+    },
+    {
+      "title": "Announcing SQL Server 2025 Preview Support on Ubuntu 26.04 LTS",
+      "url": "https://techcommunity.microsoft.com/t5/sql-server-blog/announcing-sql-server-2025-preview-support-on-ubuntu-26-04-lts/ba-p/4547833",
+      "source": "Microsoft SQL Server Blog",
+      "published": "2026-11-24",
+      "category": "SQL Server",
+      "dba_relevance": "Starting with SQL Server 2025 CU11, preview support for Ubuntu 26.04 LTS is available for evaluation and testing only — not production; DBAs planning future Linux infrastructure standardization on Ubuntu 26.04 should use this window to validate application compatibility and deployment configurations before general availability."
+    }
+  ],
+  "model": "claude-sonnet-4-6",
+  "research_stats": {
+    "candidates": 24,
+    "candidates_with_content": 24
+  },
+  "script_word_count": 200
+}
