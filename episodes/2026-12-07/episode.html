@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Database Daily – 2026-12-07</title>
+</head>
+<body style="margin:0;padding:0;background:#f3f4f6;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f4f6;">
+    <tr>
+      <td align="center" style="padding:32px 16px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+          style="max-width:640px;background:#ffffff;border-radius:14px;overflow:hidden;
+          box-shadow:0 1px 3px rgba(0,0,0,0.08);">
+          <tr>
+            <td style="background:#111827;padding:24px 32px;">
+              <div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+                color:#9ca3af;">Database Daily</div>
+              <div style="font-size:14px;color:#e5e7eb;margin-top:4px;">Monday, December 7, 2026</div>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:32px 32px 8px;">
+              <h1 style="font-size:24px;line-height:1.3;color:#111827;margin:0 0 20px;">Database Daily – 2026-12-07</h1>
+              <p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">Good morning. Here&#x27;s this week&#x27;s Database Daily, Monday, December 7, 2026.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">This week&#x27;s news is dominated by a cluster of Aurora previews that came out of re:Invent, and taken together they signal meaningful changes ahead for how DBAs manage, organize, and extend Aurora environments.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">On the Aurora PostgreSQL side, database branching enters preview — giving DBAs a potential low-cost way to spin up a copy of a cluster for upgrade testing or schema validation. Also in preview for Aurora PostgreSQL: native integration with Amazon S3 Tables, relevant to anyone thinking about tiered storage or offloading cold data from Aurora clusters.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">For Aurora MySQL, AWS is previewing database cluster groups, a new abstraction for managing multiple clusters as a unit — worth watching for teams operating Aurora at fleet scale.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">And cutting across both engines, Aurora data groups arrives in preview, targeting multi-tenant deployments where tenant isolation and access control within a shared cluster have been an ongoing operational challenge.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">All four of these are explicitly preview — none should be used in production yet, and feature scope, pricing, and availability may change before general availability. The source links for each story will take you directly to the AWS What&#x27;s New announcements for the specifics.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">That&#x27;s this week&#x27;s Database Daily digest. Stay reliable out there.</p>
+              <h2 style="font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#6b7280;margin:32px 0 14px;">Today's stories</h2>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:separate;">
+
+      <tr>
+        <td style="padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;" >
+          <span style="display:inline-block;background:#2f6fed;color:#ffffff;font-size:12px;
+            font-weight:600;letter-spacing:.02em;padding:2px 10px;border-radius:999px;
+            margin-bottom:10px;">Aurora PostgreSQL</span>
+          <div style="font-size:17px;font-weight:700;line-height:1.4;color:#111827;margin:4px 0 6px;">
+            <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/" style="color:#111827;text-decoration:none;">Announcing database branching for Amazon Aurora PostgreSQL (Preview)</a>
+          </div>
+          <div style="font-size:13px;color:#6b7280;margin-bottom:8px;">AWS What&#x27;s New · 2026-12-02</div>
+          <div style="font-size:15px;color:#374151;line-height:1.5;">Aurora PostgreSQL now offers database branching in preview, enabling DBAs to create lightweight copies of a cluster for testing, upgrades, or schema validation without duplicating full storage — worth evaluating as a pre-upgrade sandbox tool, but note preview status before relying on it in production workflows.</div>
+        </td>
+      </tr>
+      <tr><td style="height:12px;line-height:12px;font-size:0;">&nbsp;</td></tr>
+
+      <tr>
+        <td style="padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;" >
+          <span style="display:inline-block;background:#2f6fed;color:#ffffff;font-size:12px;
+            font-weight:600;letter-spacing:.02em;padding:2px 10px;border-radius:999px;
+            margin-bottom:10px;">Aurora PostgreSQL</span>
+          <div style="font-size:17px;font-weight:700;line-height:1.4;color:#111827;margin:4px 0 6px;">
+            <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/" style="color:#111827;text-decoration:none;">Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)</a>
+          </div>
+          <div style="font-size:13px;color:#6b7280;margin-bottom:8px;">AWS What&#x27;s New · 2026-12-02</div>
+          <div style="font-size:15px;color:#374151;line-height:1.5;">Aurora PostgreSQL can now integrate with Amazon S3 Tables in preview, which may affect data tiering and archival strategies for DBAs managing large Aurora clusters — preview only, so not suitable for production data pipelines yet.</div>
+        </td>
+      </tr>
+      <tr><td style="height:12px;line-height:12px;font-size:0;">&nbsp;</td></tr>
+
+      <tr>
+        <td style="padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;" >
+          <span style="display:inline-block;background:#0f9d8c;color:#ffffff;font-size:12px;
+            font-weight:600;letter-spacing:.02em;padding:2px 10px;border-radius:999px;
+            margin-bottom:10px;">Aurora MySQL</span>
+          <div style="font-size:17px;font-weight:700;line-height:1.4;color:#111827;margin:4px 0 6px;">
+            <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/" style="color:#111827;text-decoration:none;">Announcing database cluster groups for Amazon Aurora MySQL (Preview)</a>
+          </div>
+          <div style="font-size:13px;color:#6b7280;margin-bottom:8px;">AWS What&#x27;s New · 2026-12-02</div>
+          <div style="font-size:15px;color:#374151;line-height:1.5;">Aurora MySQL introduces database cluster groups in preview, a new construct for grouping and managing multiple clusters together — DBAs running fleet-scale Aurora MySQL environments should monitor this for potential impact on how they organize and govern clusters, but it remains preview.</div>
+        </td>
+      </tr>
+      <tr><td style="height:12px;line-height:12px;font-size:0;">&nbsp;</td></tr>
+
+      <tr>
+        <td style="padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;" >
+          <span style="display:inline-block;background:#2f6fed;color:#ffffff;font-size:12px;
+            font-weight:600;letter-spacing:.02em;padding:2px 10px;border-radius:999px;
+            margin-bottom:10px;">Aurora PostgreSQL</span>
+          <div style="font-size:17px;font-weight:700;line-height:1.4;color:#111827;margin:4px 0 6px;">
+            <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/" style="color:#111827;text-decoration:none;">Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)</a>
+          </div>
+          <div style="font-size:13px;color:#6b7280;margin-bottom:8px;">AWS What&#x27;s New · 2026-12-02</div>
+          <div style="font-size:15px;color:#374151;line-height:1.5;">Aurora is previewing data groups, a capability aimed at simplifying multi-tenant database architectures by logically isolating tenant data within a cluster — DBAs managing SaaS or multi-tenant Aurora deployments should review this as it may change how tenant isolation and access control are architected.</div>
+        </td>
+      </tr>
+      <tr><td style="height:12px;line-height:12px;font-size:0;">&nbsp;</td></tr>
+</table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px 32px 28px;border-top:1px solid #e5e7eb;">
+              <p style="font-size:12px;color:#9ca3af;margin:0;">
+                Personal weekly digest — generated by Claude from automated research.
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

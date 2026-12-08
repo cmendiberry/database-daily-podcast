@@ -1,0 +1,68 @@
+{
+  "episode_date": "2026-12-07",
+  "generated_at": "2026-12-08T00:15:04.740707+00:00",
+  "mode": "automated_research",
+  "sources_consulted": [
+    {
+      "source": "AWS What's New",
+      "feed_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "items_fetched": 100,
+      "items_relevant": 14,
+      "error": null
+    },
+    {
+      "source": "AWS Database Blog",
+      "feed_url": "https://aws.amazon.com/blogs/database/feed/",
+      "items_fetched": 20,
+      "items_relevant": 6,
+      "error": null
+    },
+    {
+      "source": "Microsoft SQL Server Blog",
+      "feed_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SQLServer",
+      "items_fetched": 20,
+      "items_relevant": 0,
+      "error": null
+    }
+  ],
+  "stories_selected": [
+    {
+      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+      "source": "AWS What's New",
+      "published": "2026-12-02",
+      "category": "Aurora PostgreSQL",
+      "dba_relevance": "Aurora PostgreSQL now offers database branching in preview, enabling DBAs to create lightweight copies of a cluster for testing, upgrades, or schema validation without duplicating full storage — worth evaluating as a pre-upgrade sandbox tool, but note preview status before relying on it in production workflows."
+    },
+    {
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/",
+      "source": "AWS What's New",
+      "published": "2026-12-02",
+      "category": "Aurora PostgreSQL",
+      "dba_relevance": "Aurora PostgreSQL can now integrate with Amazon S3 Tables in preview, which may affect data tiering and archival strategies for DBAs managing large Aurora clusters — preview only, so not suitable for production data pipelines yet."
+    },
+    {
+      "title": "Announcing database cluster groups for Amazon Aurora MySQL (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/",
+      "source": "AWS What's New",
+      "published": "2026-12-02",
+      "category": "Aurora MySQL",
+      "dba_relevance": "Aurora MySQL introduces database cluster groups in preview, a new construct for grouping and managing multiple clusters together — DBAs running fleet-scale Aurora MySQL environments should monitor this for potential impact on how they organize and govern clusters, but it remains preview."
+    },
+    {
+      "title": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/",
+      "source": "AWS What's New",
+      "published": "2026-12-02",
+      "category": "Aurora PostgreSQL",
+      "dba_relevance": "Aurora is previewing data groups, a capability aimed at simplifying multi-tenant database architectures by logically isolating tenant data within a cluster — DBAs managing SaaS or multi-tenant Aurora deployments should review this as it may change how tenant isolation and access control are architected."
+    }
+  ],
+  "model": "claude-sonnet-4-6",
+  "research_stats": {
+    "candidates": 20,
+    "candidates_with_content": 20
+  },
+  "script_word_count": 214
+}

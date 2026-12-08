@@ -1,0 +1,13 @@
+Good morning. Here's this week's Database Daily, Monday, December 7, 2026.
+
+This week's news is dominated by a cluster of Aurora previews that came out of re:Invent, and taken together they signal meaningful changes ahead for how DBAs manage, organize, and extend Aurora environments.
+
+On the Aurora PostgreSQL side, database branching enters preview — giving DBAs a potential low-cost way to spin up a copy of a cluster for upgrade testing or schema validation. Also in preview for Aurora PostgreSQL: native integration with Amazon S3 Tables, relevant to anyone thinking about tiered storage or offloading cold data from Aurora clusters.
+
+For Aurora MySQL, AWS is previewing database cluster groups, a new abstraction for managing multiple clusters as a unit — worth watching for teams operating Aurora at fleet scale.
+
+And cutting across both engines, Aurora data groups arrives in preview, targeting multi-tenant deployments where tenant isolation and access control within a shared cluster have been an ongoing operational challenge.
+
+All four of these are explicitly preview — none should be used in production yet, and feature scope, pricing, and availability may change before general availability. The source links for each story will take you directly to the AWS What's New announcements for the specifics.
+
+That's this week's Database Daily digest. Stay reliable out there.
