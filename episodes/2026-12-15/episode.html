@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Database Daily – 2026-12-15</title>
+</head>
+<body style="margin:0;padding:0;background:#f3f4f6;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f4f6;">
+    <tr>
+      <td align="center" style="padding:32px 16px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+          style="max-width:640px;background:#ffffff;border-radius:14px;overflow:hidden;
+          box-shadow:0 1px 3px rgba(0,0,0,0.08);">
+          <tr>
+            <td style="background:#111827;padding:24px 32px;">
+              <div style="font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+                color:#9ca3af;">Database Daily</div>
+              <div style="font-size:14px;color:#e5e7eb;margin-top:4px;">Tuesday, December 15, 2026</div>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:32px 32px 8px;">
+              <h1 style="font-size:24px;line-height:1.3;color:#111827;margin:0 0 20px;">Database Daily – 2026-12-15</h1>
+              <p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">Good morning. Here&#x27;s this week&#x27;s Database Daily, Tuesday, December 15, 2026.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">The dominant story this week is a broad SQL Server security patch wave. Microsoft shipped CVE-2026-66823 fixes — a Denial of Service vulnerability — across SQL Server 2017, 2019, 2022, and 2025, covering both GDR and CU release tracks. If you&#x27;re running any of those versions anywhere, this is a patch you need to plan for now.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">On the Aurora PostgreSQL front, AWS has made PostgreSQL 19.0 available inside the RDS Database Preview Environment. This is preview-only — not production-ready — but it&#x27;s the right time for Aurora PostgreSQL teams to start compatibility testing before GA arrives.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">For RDS SQL Server shops, AWS added two operationally useful capabilities: major version upgrades under Bring Your Own Media licensing, and the ability to restore Developer Edition snapshots. Both expand what DBAs can do when managing licensed SQL Server workloads on RDS.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">Finally, Aurora DSQL picked up point-in-time recovery this week. PITR is a foundational data protection feature, and its arrival makes DSQL meaningfully more viable for production workloads. If you&#x27;re running or planning DSQL clusters, now is the time to update your recovery runbooks.</p>
+<p style="font-size:16px;line-height:1.65;color:#1f2937;margin:0 0 16px;">That&#x27;s this week&#x27;s Database Daily digest. Stay reliable out there.</p>
+              <h2 style="font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#6b7280;margin:32px 0 14px;">Today's stories</h2>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:separate;">
+
+      <tr>
+        <td style="padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;" >
+          <span style="display:inline-block;background:#c0392b;color:#ffffff;font-size:12px;
+            font-weight:600;letter-spacing:.02em;padding:2px 10px;border-radius:999px;
+            margin-bottom:10px;">SQL Server</span>
+          <div style="font-size:17px;font-weight:700;line-height:1.4;color:#111827;margin:4px 0 6px;">
+            <a href="https://techcommunity.microsoft.com/t5/sql-server-blog/security-update-for-sql-server-2022-rtm-cu28/ba-p/4580421" style="color:#111827;text-decoration:none;">Security Updates for SQL Server 2017, 2019, 2022, and 2025 (CVE-2026-66823)</a>
+          </div>
+          <div style="font-size:13px;color:#6b7280;margin-bottom:8px;">Microsoft SQL Server Blog · 2026-12-09</div>
+          <div style="font-size:15px;color:#374151;line-height:1.5;">Microsoft released GDR and CU security updates across SQL Server 2017, 2019, 2022, and 2025 addressing CVE-2026-66823, a Denial of Service vulnerability — DBAs running any of these versions on-premises or on EC2 should apply the appropriate KB (5133577, 5136058–5136063) promptly.</div>
+        </td>
+      </tr>
+      <tr><td style="height:12px;line-height:12px;font-size:0;">&nbsp;</td></tr>
+
+      <tr>
+        <td style="padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;" >
+          <span style="display:inline-block;background:#2f6fed;color:#ffffff;font-size:12px;
+            font-weight:600;letter-spacing:.02em;padding:2px 10px;border-radius:999px;
+            margin-bottom:10px;">Aurora PostgreSQL</span>
+          <div style="font-size:17px;font-weight:700;line-height:1.4;color:#111827;margin:4px 0 6px;">
+            <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/" style="color:#111827;text-decoration:none;">Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment</a>
+          </div>
+          <div style="font-size:13px;color:#6b7280;margin-bottom:8px;">AWS What&#x27;s New · 2026-12-08</div>
+          <div style="font-size:15px;color:#374151;line-height:1.5;">Aurora PostgreSQL 19.0 is now available in the RDS Database Preview Environment — not production — giving Aurora PostgreSQL DBAs an early opportunity to test compatibility and workloads ahead of a future GA release.</div>
+        </td>
+      </tr>
+      <tr><td style="height:12px;line-height:12px;font-size:0;">&nbsp;</td></tr>
+
+      <tr>
+        <td style="padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;" >
+          <span style="display:inline-block;background:#c0392b;color:#ffffff;font-size:12px;
+            font-weight:600;letter-spacing:.02em;padding:2px 10px;border-radius:999px;
+            margin-bottom:10px;">SQL Server</span>
+          <div style="font-size:17px;font-weight:700;line-height:1.4;color:#111827;margin:4px 0 6px;">
+            <a href="https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/" style="color:#111827;text-decoration:none;">Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore</a>
+          </div>
+          <div style="font-size:13px;color:#6b7280;margin-bottom:8px;">AWS What&#x27;s New · 2026-12-09</div>
+          <div style="font-size:15px;color:#374151;line-height:1.5;">RDS for SQL Server now supports major version upgrades under Bring Your Own Media (BYOM) and restoring Developer Edition snapshots, expanding version lifecycle and testing options for DBAs managing licensed SQL Server instances on RDS.</div>
+        </td>
+      </tr>
+      <tr><td style="height:12px;line-height:12px;font-size:0;">&nbsp;</td></tr>
+
+      <tr>
+        <td style="padding:16px 20px;border:1px solid #e5e7eb;border-radius:10px;" >
+          <span style="display:inline-block;background:#6b7280;color:#ffffff;font-size:12px;
+            font-weight:600;letter-spacing:.02em;padding:2px 10px;border-radius:999px;
+            margin-bottom:10px;">General DBA</span>
+          <div style="font-size:17px;font-weight:700;line-height:1.4;color:#111827;margin:4px 0 6px;">
+            <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/" style="color:#111827;text-decoration:none;">Amazon Aurora DSQL now supports point-in-time recovery</a>
+          </div>
+          <div style="font-size:13px;color:#6b7280;margin-bottom:8px;">AWS What&#x27;s New · 2026-12-10</div>
+          <div style="font-size:15px;color:#374151;line-height:1.5;">Aurora DSQL gains point-in-time recovery, a key data protection capability for DBAs evaluating or already operating DSQL clusters in production — review your DSQL backup and recovery runbooks to incorporate PITR.</div>
+        </td>
+      </tr>
+      <tr><td style="height:12px;line-height:12px;font-size:0;">&nbsp;</td></tr>
+</table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px 32px 28px;border-top:1px solid #e5e7eb;">
+              <p style="font-size:12px;color:#9ca3af;margin:0;">
+                Personal weekly digest — generated by Claude from automated research.
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

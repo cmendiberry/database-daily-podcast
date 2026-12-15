@@ -1,0 +1,11 @@
+Good morning. Here's this week's Database Daily, Tuesday, December 15, 2026.
+
+The dominant story this week is a broad SQL Server security patch wave. Microsoft shipped CVE-2026-66823 fixes — a Denial of Service vulnerability — across SQL Server 2017, 2019, 2022, and 2025, covering both GDR and CU release tracks. If you're running any of those versions anywhere, this is a patch you need to plan for now.
+
+On the Aurora PostgreSQL front, AWS has made PostgreSQL 19.0 available inside the RDS Database Preview Environment. This is preview-only — not production-ready — but it's the right time for Aurora PostgreSQL teams to start compatibility testing before GA arrives.
+
+For RDS SQL Server shops, AWS added two operationally useful capabilities: major version upgrades under Bring Your Own Media licensing, and the ability to restore Developer Edition snapshots. Both expand what DBAs can do when managing licensed SQL Server workloads on RDS.
+
+Finally, Aurora DSQL picked up point-in-time recovery this week. PITR is a foundational data protection feature, and its arrival makes DSQL meaningfully more viable for production workloads. If you're running or planning DSQL clusters, now is the time to update your recovery runbooks.
+
+That's this week's Database Daily digest. Stay reliable out there.
