@@ -1,0 +1,60 @@
+{
+  "episode_date": "2026-12-21",
+  "generated_at": "2026-12-21T20:01:15.727827+00:00",
+  "mode": "automated_research",
+  "sources_consulted": [
+    {
+      "source": "AWS What's New",
+      "feed_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+      "items_fetched": 100,
+      "items_relevant": 26,
+      "error": null
+    },
+    {
+      "source": "AWS Database Blog",
+      "feed_url": "https://aws.amazon.com/blogs/database/feed/",
+      "items_fetched": 20,
+      "items_relevant": 3,
+      "error": null
+    },
+    {
+      "source": "Microsoft SQL Server Blog",
+      "feed_url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=SQLServer",
+      "items_fetched": 20,
+      "items_relevant": 5,
+      "error": null
+    }
+  ],
+  "stories_selected": [
+    {
+      "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+      "source": "AWS What's New",
+      "published": "2026-12-17",
+      "category": "Aurora PostgreSQL",
+      "dba_relevance": "Database cluster groups for Aurora PostgreSQL are now in preview — DBAs managing multiple Aurora PostgreSQL clusters should evaluate this feature for how it may affect fleet-level management, failover organization, and operational grouping of clusters."
+    },
+    {
+      "title": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+      "source": "AWS What's New",
+      "published": "2026-12-16",
+      "category": "General DBA",
+      "dba_relevance": "RDS now simplifies previously complex workflows around changing encryption settings and restoring snapshots across AWS accounts — DBAs responsible for backup/recovery, DR, and encryption compliance should review the updated capabilities to streamline their runbooks."
+    },
+    {
+      "title": "Half the Cores, Nearly the Same Perf: SQL Server 2025 on HPE ProLiant DL525 Gen13 Sets TPC-H Record",
+      "url": "https://techcommunity.microsoft.com/t5/sql-server-blog/half-the-cores-nearly-the-same-perf-sql-server-2025-on-hpe/ba-p/4582428",
+      "source": "Microsoft SQL Server Blog",
+      "published": "2026-12-15",
+      "category": "SQL Server",
+      "dba_relevance": "An audited TPC-H benchmark shows SQL Server 2025 Enterprise on a single-socket 64-core HPE DL525 Gen13 reaching 93.7% of the previous best dual-socket 128-core result — DBAs planning hardware refreshes or license cost reductions for large analytics workloads should review this capacity planning data before their next procurement cycle."
+    }
+  ],
+  "model": "claude-sonnet-4-6",
+  "research_stats": {
+    "candidates": 34,
+    "candidates_with_content": 34
+  },
+  "script_word_count": 248
+}

@@ -1,0 +1,13 @@
+Good morning. Here's this week's Database Daily, Monday, December 21, 2026.
+
+This week's news spans Aurora PostgreSQL fleet management, a meaningful RDS operational simplification, and a SQL Server capacity planning benchmark worth reading before your next hardware refresh.
+
+The headline Aurora story is the preview launch of database cluster groups for Amazon Aurora PostgreSQL. If you manage a large fleet of Aurora PostgreSQL clusters, this new feature is worth getting eyes on early — the preview window is your opportunity to shape how you'd use it operationally before it goes GA.
+
+On the broader RDS front, AWS has simplified two workflows that have historically been friction points: changing encryption settings on existing instances and restoring snapshots across AWS accounts. Both touch backup, recovery, and compliance processes that most DBAs revisit regularly, so it's worth checking whether your runbooks can be updated to take advantage.
+
+Over on the SQL Server side, an audited TPC-H result published this week makes a compelling capacity planning argument: a single-socket 64-core HPE ProLiant DL525 Gen13 running SQL Server 2025 Enterprise hit 93.7% of the previous top dual-socket 128-core result. For shops facing a hardware refresh or staring down a SQL Server core-license renewal, the per-core efficiency story here is directly relevant to procurement planning.
+
+Notably, several AWS What's New pages this week returned only navigation boilerplate with no substantive detail — where that was the case, stories were held rather than guessed at.
+
+That's this week's Database Daily digest. Stay reliable out there.
